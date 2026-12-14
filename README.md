@@ -86,9 +86,9 @@
 
 | 字體&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 下載檔&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 字重 | 大小&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 必裝 |
 | --- | --- | --- | ---: | :-: |
-| Maple Mono NF GenSen | `MapleMonoNFGenSen.zip` | 16 | 325.4 MB | |
+| Maple Mono NF GenSen 楓泉等寬 月（中文：源泉圓體） | `MapleMonoNFGenSen.zip` | 16 | 325.4 MB | |
 
-> 💡 下學期的網頁設計課會寫 HTML／CSS，建議先裝這套。它是寫程式用的等寬字體，中文和英文對得整齊，還內建 Nerd Font 圖示，在 VS Code 等編輯器裡看程式碼會清楚很多。
+> 💡 下學期的網頁設計課會寫 HTML／CSS，建議先裝這套。它是寫程式用的等寬字體，中文部分使用源泉圓體（GenSen Rounded），中文和英文對得整齊，還內建 Nerd Font 圖示，在 VS Code 等編輯器裡看程式碼會清楚很多。
 
 ## 字體預覽
 
