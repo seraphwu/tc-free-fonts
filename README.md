@@ -6,6 +6,7 @@
 
 到 **[Releases](https://github.com/seraphwu/tc-free-fonts/releases/latest)** 頁面，在 Assets 底下挑需要的字族 zip 下載。
 
+- 想一次下載全部字體：[全部字體打包（Google Drive）](https://drive.google.com/file/d/11zmxSQwoxAuHkBlddEfLl-XSNkMlTMTz/view?usp=sharing)。檔案很大，建議用學校網路下載。
 - 想先看字長什麼樣子，可以下載 [字體表-20261214.pdf](https://github.com/seraphwu/tc-free-fonts/releases/download/v2026.12.14/font-specimen-20261214.pdf)，裡面有每套字體的樣張和字重。
 - 不用全部下載。先裝下面標 ✅ 的「建議必裝」就夠上課用。
 - 不要按綠色的「Code → Download ZIP」，那裡面只有說明文件，沒有字體。
