@@ -89,6 +89,8 @@
 | Maple Mono NF GenSen 楓泉等寬 月（中文：源泉圓體） | `MapleMonoNFGenSen.zip` | 16 | 325.4 MB | |
 
 > 💡 下學期的網頁設計課會寫 HTML／CSS，建議先裝這套。它是寫程式用的等寬字體，中文部分使用源泉圓體（GenSen Rounded），中文和英文對得整齊，還內建 Nerd Font 圖示，在 VS Code 等編輯器裡看程式碼會清楚很多。
+>
+> 這套是 Seraph 老師[自己合成的版本](https://github.com/seraphwu/maple-mono-nf-gensen)：英文用 Maple Mono NF，中文用源泉圓體，改成中英 2:1 等寬。原始專案：[Maple Mono](https://github.com/subframe7536/maple-font)、[源泉圓體](https://github.com/ButTaiwan/gensen-font)，皆為 OFL 1.1。
 
 ## 字體預覽
 
@@ -227,6 +229,6 @@
 - 朱古力黑體：<https://github.com/MoonlitOwen/ChocolateSans>
 - 饅頭黑體：<https://github.com/mant0u0/MantouSans>
 - jf open 粉圓：<https://github.com/justfont/open-huninn-font>
-- Maple Mono NF GenSen：<https://github.com/seraphwu/maple-mono-nf-gensen>（由 [Maple Mono](https://github.com/subframe7536/maple-font) 與[源泉圓體](https://github.com/ButTaiwan/gensen-font)合成）
+- Maple Mono NF GenSen：<https://github.com/seraphwu/maple-mono-nf-gensen>（Seraph 改作，由 [Maple Mono](https://github.com/subframe7536/maple-font) 與[源泉圓體](https://github.com/ButTaiwan/gensen-font)合成）
 
 如有任何字體作者希望移除，請開 Issue 告知。
