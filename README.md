@@ -1,6 +1,6 @@
 # tc-free-fonts 繁體中文免費字體包
 
-「數位圖像製作實務：Ps 與 Ai」課程用的繁體中文免費字體，共 23 個字族。全部都是可以自由使用、轉發的開源授權（OFL 1.1 為主），做作業、作品集、商業案子都可以用。
+「數位圖像製作實務：Ps 與 Ai」課程用的繁體中文免費字體，共 24 個字族。全部都是可以自由使用、轉發的開源授權（OFL 1.1 為主），做作業、作品集、商業案子都可以用。
 
 ## 下載
 
@@ -81,6 +81,14 @@
 | 昭源環方 | `ChironGoRoundTC.zip` | 10 | 194.4 MB | |
 
 > 饅頭黑體、粉圓、芫荽約 1～1.3 萬字，夢源 TW 版約 2.1 萬字，遇到罕用字可能會缺字，換一套字體就好。
+
+### 等寬（寫程式用）
+
+| 字體&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 下載檔&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 字重 | 大小&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 必裝 |
+| --- | --- | --- | ---: | :-: |
+| Maple Mono NF GenSen | `MapleMonoNFGenSen.zip` | 16 | 325.4 MB | |
+
+> 💡 下學期的網頁設計課會寫 HTML／CSS，建議先裝這套。它是寫程式用的等寬字體，中文和英文對得整齊，還內建 Nerd Font 圖示，在 VS Code 等編輯器裡看程式碼會清楚很多。
 
 ## 字體預覽
 
@@ -188,6 +196,12 @@
 
 ![昭源環方](previews/ChironGoRoundTC.png)
 
+### 等寬（寫程式用）
+
+#### Maple Mono NF GenSen
+
+![Maple Mono NF GenSen](previews/MapleMonoNFGenSen.png)
+
 ## 常見問題
 
 **裝完在 Ps／Ai 找不到字體？**
@@ -213,5 +227,6 @@
 - 朱古力黑體：<https://github.com/MoonlitOwen/ChocolateSans>
 - 饅頭黑體：<https://github.com/mant0u0/MantouSans>
 - jf open 粉圓：<https://github.com/justfont/open-huninn-font>
+- Maple Mono NF GenSen：<https://github.com/seraphwu/maple-mono-nf-gensen>（由 [Maple Mono](https://github.com/subframe7536/maple-font) 與[源泉圓體](https://github.com/ButTaiwan/gensen-font)合成）
 
 如有任何字體作者希望移除，請開 Issue 告知。
